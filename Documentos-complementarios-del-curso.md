@@ -1,6 +1,13 @@
-Welcome to the GMT_shortcourse wiki!
+# Welcome to the GMT_shortcourse wiki!
 
-# examinar el directorio actual
+## Navegar en el arbol de directorios
+
+cd (change directory), pwd (print working directory)
+  cd (ir al directorio home)
+  cd ~/shortcourse (ir a la la carpeta shortcourse en /home)
+ 
+
+## examinar el directorio actual
 
 ls (lista cada archivo y subcarpeta en la carpeta actual)
 
@@ -11,3 +18,13 @@ ls *.sh (lista solo los scripts bash)
 ls *.pdf > plots.txt (crea un txt con los gráficos de formato PDF)
 
 ls -t | head (muestra los 10 archivos recientes, puedens ser menos head -4)
+
+## Hacer que un script sea ejecutable
+
+chmod +x script.sh (da permiso para ejecutar el script)
+
+### se puede correr el scrpt de diferentes manera
+
+1. bash script.sh (lo da como argumento a bash)
+2. bash -xv script.sh (lo mismo, pero imprime los comandos al correr)
+3. script.sh (lo corre como un programa si lo configuras como ejecutable)
