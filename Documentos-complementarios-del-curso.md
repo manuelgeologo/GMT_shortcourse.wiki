@@ -3,11 +3,13 @@
 ## Navegar en el arbol de directorios
 
 cd (change directory), pwd (print working directory)
-  cd (ir al directorio home)
-  cd ~/shortcourse (ir a la la carpeta shortcourse en /home)
+
+cd (ir al directorio home)
+
+cd ~/shortcourse (ir a la la carpeta shortcourse en /home)
  
 
-## examinar el directorio actual
+## Examinar el directorio actual
 
 ls (lista cada archivo y subcarpeta en la carpeta actual)
 
@@ -18,6 +20,18 @@ ls *.sh (lista solo los scripts bash)
 ls *.pdf > plots.txt (crea un txt con los gráficos de formato PDF)
 
 ls -t | head (muestra los 10 archivos recientes, puedens ser menos head -4)
+
+#Crear y borrar directorios 
+
+mkdir dir (crea una subcarpeta llamada dir en la carpeta donde estés) 
+
+rmdir dir (borrar la subcarpeta dir en la carpeta que estés)
+
+rm -f file (borrar el archivo file)
+
+rm -f *.pdf (borra todos los archivos pdf de la carpeta(
+
+rm -rf figs (borra la carpeta figs y su contenido)
 
 ## Hacer que un script sea ejecutable
 
